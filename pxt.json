@@ -1,10 +1,10 @@
 {
     "name": "mi-matriz-8x8",
     "version": "1.0.0",
-    "description": "Control educativo de matriz NeoPixel 8x8 para microbit",
+    "description": "Extension educativa NeoPixel 8x8 para microbit",
     "dependencies": {
         "core": "*",
-        "neopixel": "github:microsoft/pxt-neopixel"
+        "neopixel": "github:microsoft/pxt-neopixel#v0.7.6"
     },
     "files": [
         "main.ts"
